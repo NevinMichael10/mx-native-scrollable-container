@@ -1,0 +1,38 @@
+{
+  "name": "scrollablecontainer",
+  "widgetName": "ScrollableContainer",
+  "version": "1.0.0",
+  "description": "A scrollable container widget for Mendix mobile applications.",
+  "copyright": "© Mendix Technology BV 2022. All rights reserved.",
+  "author": "Nevin",
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "Apache-2.0",
+  "config": {
+    "projectPath": "D:\\\\Projects\\\\AWNIC Mobile App-FNOLJourney"
+  },
+  "packagePath": "strebentechnik",
+  "scripts": {
+    "start": "pluggable-widgets-tools start:native",
+    "build": "pluggable-widgets-tools build:native",
+    "lint": "pluggable-widgets-tools lint",
+    "lint:fix": "pluggable-widgets-tools lint:fix",
+    "prerelease": "npm run lint",
+    "release": "pluggable-widgets-tools release:native"
+  },
+  "devDependencies": {
+    "@mendix/pluggable-widgets-tools": "^10.15.0",
+    "@types/big.js": "^6.0.2"
+  },
+  "resolutions": {
+    "react": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "react-native": "0.77.3"
+  },
+  "overrides": {
+    "react": "^18.2.0",
+    "@types/react": "^18.2.0",
+    "react-native": "0.77.3"
+  }
+}

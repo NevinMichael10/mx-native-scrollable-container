@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget
+    id="strebentechnik.scrollablecontainer.ScrollableContainer"
+    pluginWidget="true"
+    needsEntityContext="false"
+    offlineCapable="true"
+    supportedPlatform="Native"
+    xmlns="http://www.mendix.com/widget/1.0/"
+>
+    <name>Scrollable Container</name>
+    <description>Container with configurable scrolling</description>
+    <properties>
+        <propertyGroup caption="Scroll Settings">
+            <property key="scrollEnabled" type="boolean" defaultValue="true">
+                <caption>Enable Scroll</caption>
+                <description>Enable or disable scrolling</description>
+            </property>
+            <property key="horizontal" type="boolean" defaultValue="true">
+                <caption>Horizontal Scroll</caption>
+                <description>If enabled, the container scrolls horizontally. If disabled, it scrolls vertically.</description>
+            </property>
+            <property key="showHorizontalIndicator" type="boolean" defaultValue="false">
+                <caption>Show Horizontal Indicator</caption>
+                <description>Show horizontal scroll indicator</description>
+            </property>
+            <property key="showVerticalIndicator" type="boolean" defaultValue="false">
+                <caption>Show Vertical Indicator</caption>
+                <description>Show vertical scroll indicator</description>
+            </property>
+        </propertyGroup>
+        <propertyGroup caption="Content">
+            <property key="content" type="widgets">
+                <caption>Content</caption>
+                <description>Widgets inside the scroll container</description>
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>
